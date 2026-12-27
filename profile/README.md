@@ -13,14 +13,24 @@
 
 ---
 
+> **Não é da área de tecnologia?** Comece por
+> [**Conheça a Atlas**](https://github.com/setrem-robot/atlas-vault#readme):
+> a mesma história em linguagem simples, com imagens.
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/setrem-robot/atlas-vault/main/anexos/rostos-da-atlas.png" width="640" alt="Seis expressões da Atlas: feliz, ouvindo, pensando, falando, dormindo e brava" />
+
+</div>
+
 ## A Atlas
 
 A **Atlas** é um robô construído do zero por alunos da SETREM. Ela tem uma cara
-que olha e responde, um corpo que anda, e um celular que a dirige — e as três
+que olha e responde, um corpo feito para andar, e um celular que a dirige — e as três
 coisas são software nosso, rodando num **Raspberry Pi 5**.
 
-Nada de nuvem de terceiros para pensar: a IA de conversação roda **na nossa
-própria rede**, e cai para um modelo dentro do robô quando a rede não está lá.
+Nada de nuvem de terceiros para pensar: a IA de conversação foi treinada por
+nós e roda **dentro do próprio robô**, sem depender da internet.
 
 ## Os três repositórios
 
@@ -42,7 +52,8 @@ acesso à VM da faculdade.
 
 ## O que já funciona
 
-Tudo nesta lista roda e foi verificado. O que é planejamento está na lista
+Tudo nesta lista roda e foi verificado, no robô ou em teste de software. **O
+robô ainda não anda:** os motores só rodaram simulados. O que é planejamento está na lista
 seguinte.
 
 #### A cara
@@ -89,15 +100,12 @@ seguinte.
 
 Lista honesta, na ordem de quanto cada item trava os outros.
 
-- **Um broker só no Raspberry Pi.** Hoje dois programas tentam subir um
-  Mosquitto na mesma porta, e o segundo falha em silêncio. O sintoma engana:
-  o app conecta, o comando chega, e o robô não se mexe.
+- **Instalar a versão nova no robô.** As correções de dezembro de 2026 estão
+  aprovadas e homologadas em software; o robô ainda roda a versão anterior.
 - **Os motores no hardware.** O código tem 45 testes e roda simulado num
   notebook. O que nunca aconteceu é um motor de verdade girar com ele.
 - **O GPS.** O serviço existe e publica; o módulo ainda não está montado.
-- **A nuvem na VM do LARCC.** Está pronta e testada, mas rodando na máquina de
-  mesa de um dos integrantes. Migrar é trocar as senhas e parar de passar um
-  arquivo.
+- **O site e a API no ar.** Em 27/12/2026 o endereço público está fora do ar.
 - **A Atlas não sabe nada do próprio corpo.** Ela não recebe a telemetria: não
   sabe a bateria, onde está, se está andando. E não fala o que o app manda —
   o tópico existe, ninguém escuta.
